@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Knightsarea.aternos.me",
-    "port": 19132,
-    "version": "26.71.1",
+    "ip": "SizuXZero.aternos.me",
+    "port": 53601,
+    "version": "1.20.1",
     "try-creative": false
   },
   "position": {
